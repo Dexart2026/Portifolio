@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>André Caetano | Portfólio</title>
+    <meta name="description" content="Portfólio de André Caetano, desenvolvedor front-end em formação." />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <link rel="stylesheet" href="portifólio.css" />
+</head>
+
+<body>
+    <header>
+        <div class="container nav">
+            <a href="#home" class="logo">Dexart<span> Studio</span></a>
+
+            <button class="menu-btn" id="menuBtn" aria-label="Abrir menu" type="button">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#tecnologias">Tecnologias</a></li>
+                <li><a href="#projetos">Projetos</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="container hero-content">
+                <div class="hero-text reveal">
+                    <span class="tag">Desenvolvedor Front-end em formação</span>
+                    <h1>Olá, eu sou <span>André Caetano</span></h1>
+                    <p>
+                        Estou construindo minha jornada na programação com foco em
+                        desenvolvimento front-end, criando projetos práticos com HTML,
+                        CSS e JavaScript para evoluir cada vez mais na área.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#projetos" class="btn btn-primary">
+                            <i class="fa-solid fa-code"></i> Ver projetos
+                        </a>
+                        <a href="#contato" class="btn btn-secondary">
+                            <i class="fa-solid fa-envelope"></i> Entrar em contato
+                        </a>
+                    </div>
+
+                    <div class="socials">
+                        <a href="https://www.linkedin.com/in/andre-cs-dex/" target="_blank" rel="noopener noreferrer"
+                            aria-label="LinkedIn">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://github.com/Dexart2026" target="_blank" rel="noopener noreferrer"
+                            aria-label="GitHub">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                        <!-- <a href="https://www.instagram.com/dexart_cs" target="_blank" rel="noopener noreferrer"
+                            aria-label="Instagram">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a> -->
+                        <a href="https://wa.me/5522998224615" target="_blank" rel="noopener noreferrer"
+                            aria-label="WhatsApp">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-card reveal">
+                    <div class="profile-box">
+                        <img src="./imagens/profile-new.png" alt="Foto de André Caetano" />
+                        <h2>André Caetano</h2>
+                        <p>Front-end em formação • HTML • CSS • JavaScript</p>
+
+                        <div class="mini-infos">
+                            <div class="mini-card">
+                                <strong>4+</strong>
+                                <span>Projetos principais</span>
+                            </div>
+                            <div class="mini-card">
+                                <strong>100%</strong>
+                                <span>Foco em evolução</span>
+                            </div>
+                            <div class="mini-card">
+                                <strong>Front-end / Desenvolvedor Web</strong>
+                                <span>Área de interesse</span>
+                            </div>
+                            <div class="mini-card">
+                                <strong>Remoto</strong>
+                                <span>Objetivo profissional</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="sobre">
+            <div class="container">
+                <div class="reveal">
+                    <h2 class="section-title">Sobre mim</h2>
+                    <p class="section-subtitle">
+                        Um pouco sobre minha jornada na programação e no desenvolvimento web.
+                    </p>
+                </div>
+
+                <div class="grid-2">
+                    <div class="card reveal">
+                        <h3>Minha trajetória</h3>
+                        <p>
+                            Sou estudante de desenvolvimento front-end e venho praticando com
+                            projetos próprios para melhorar minha base em HTML, CSS e
+                            JavaScript. Gosto de construir interfaces visuais, testar ideias
+                            criativas e transformar estudos em projetos reais.
+                        </p>
+                    </div>
+
+                    <div class="card reveal">
+                        <h3>Meu objetivo</h3>
+                        <p>
+                            Busco uma oportunidade de estágio remoto ou projetos pequenos para
+                            ganhar experiência prática, evoluir tecnicamente e contribuir com
+                            dedicação, criatividade e vontade de aprender.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="tecnologias">
+            <div class="container">
+                <div class="reveal">
+                    <h2 class="section-title">Tecnologias</h2>
+                    <p class="section-subtitle">
+                        Ferramentas e conhecimentos que venho utilizando e desenvolvendo.
+                    </p>
+                </div>
+
+                <div class="card reveal tech-card-wrapper">
+                    <div class="tech-header">
+                        <h3>Stack atual</h3>
+                    </div>
+
+                    <div class="tech-selector-wrapper">
+                        <button class="tech-arrow tech-arrow-left" id="techPrev" type="button"
+                            aria-label="Voltar tecnologias">
+                            <i class="fa-solid fa-chevron-left"></i>
+                        </button>
+
+                        <div class="tech-selector" id="techCarousel">
+                            <div class="tech-class html">
+                                <i class="fa-brands fa-html5"></i>
+                                <span>HTML5</span>
+                            </div>
+
+                            <div class="tech-class css">
+                                <i class="fa-brands fa-css3-alt"></i>
+                                <span>CSS3</span>
+                            </div>
+
+                            <div class="tech-class js">
+                                <i class="fa-brands fa-js"></i>
+                                <span>JavaScript</span>
+                            </div>
+
+                            <div class="tech-class responsive">
+                                <i class="fa-solid fa-mobile-screen-button"></i>
+                                <span>Responsividade</span>
+                            </div>
+
+                            <div class="tech-class api">
+                                <i class="fa-solid fa-cloud"></i>
+                                <span>Consumo de API</span>
+                            </div>
+
+                            <div class="tech-class dom">
+                                <i class="fa-solid fa-code"></i>
+                                <span>DOM</span>
+                            </div>
+
+                            <div class="tech-class uiux">
+                                <i class="fa-solid fa-palette"></i>
+                                <span>UI/UX básico</span>
+                            </div>
+
+                            <div class="tech-class github">
+                                <i class="fa-brands fa-github"></i>
+                                <span>GitHub</span>
+                            </div>
+                        </div>
+
+                        <button class="tech-arrow tech-arrow-right" id="techNext" type="button"
+                            aria-label="Avançar tecnologias">
+                            <i class="fa-solid fa-chevron-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projetos">
+            <div class="container">
+                <div class="reveal">
+                    <h2 class="section-title">Projetos</h2>
+                    <p class="section-subtitle">
+                        Alguns projetos que mostram minha evolução prática no front-end.
+                    </p>
+                </div>
+
+                <div class="projects-grid">
+                    <article class="project-card reveal">
+                        <button class="project-open" type="button" data-project="dexflix"
+                            aria-label="Abrir detalhes do projeto Dexflix">
+                            <div class="project-image">
+                                <img src="./imagens/Dexflix-capa.png" alt="Capa do projeto Dexflix" />
+                                <span class="project-overlay">Ver detalhes</span>
+                            </div>
+                        </button>
+
+                        <div class="project-content">
+                            <h3>Dexflix</h3>
+                            <p>
+                                Projeto inspirado em plataformas de streaming, criado para
+                                praticar layout moderno, organização de catálogo, responsividade
+                                e interações com JavaScript.
+                            </p>
+
+                            <div class="project-tags">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                                <span>Responsivo</span>
+                            </div>
+
+                            <div class="project-links">
+                                <button class="project-detail-btn" type="button" data-project="dexflix">Ver
+                                    detalhes</button>
+                                <a href="https://github.com/Dexart2026/Dex-Alura" target="_blank"
+                                    rel="noopener noreferrer">GitHub</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal">
+                        <button class="project-open" type="button" data-project="clima"
+                            aria-label="Abrir detalhes do projeto Weather App">
+                            <div class="project-image">
+                                <img src="./imagens/Climaapp-capa.png" alt="Capa do projeto Weather App" />
+                                <span class="project-overlay">Ver detalhes</span>
+                            </div>
+                        </button>
+
+                        <div class="project-content">
+                            <h3>Weather App</h3>
+                            <p>
+                                Aplicação web com consumo de API para exibir informações do tempo,
+                                previsão, máxima, mínima e recursos de interface como dark mode
+                                e histórico de busca.
+                            </p>
+
+                            <div class="project-tags">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                                <span>API</span>
+                            </div>
+
+                            <div class="project-links">
+                                <button class="project-detail-btn" type="button" data-project="clima">Ver
+                                    detalhes</button>
+                                <a href="https://github.com/Dexart2026/Weather-Dex" target="_blank"
+                                    rel="noopener noreferrer">GitHub</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal">
+                        <button class="project-open" type="button" data-project="barbearia"
+                            aria-label="Abrir detalhes do projeto Barbearia Imperial">
+                            <div class="project-image">
+                                <img src="./imagens/barber-capa.png" alt="Capa do projeto Barbearia Imperial" />
+                                <span class="project-overlay">Ver detalhes</span>
+                            </div>
+                        </button>
+
+                        <div class="project-content">
+                            <h3>Barbearia Imperial</h3>
+                            <p>
+                                Landing page moderna para uma barbearia, com foco em identidade visual,
+                                apresentação de serviços, contato via WhatsApp e experiência responsiva.
+                            </p>
+
+                            <div class="project-tags">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                                <span>Landing Page</span>
+                            </div>
+
+                            <div class="project-links">
+                                <button class="project-detail-btn" type="button" data-project="barbearia">
+                                    Ver detalhes
+                                </button>
+                                <a href="https://github.com/Dexart2026/Dex-land-page" target="_blank"
+                                    rel="noopener noreferrer">GitHub</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal">
+                        <button class="project-open" type="button" data-project="listadex"
+                            aria-label="Abrir detalhes do projeto Listadex">
+                            <div class="project-image">
+                                <img src="./imagens/Lista-capa.png" alt="Capa do projeto Listadex" />
+                                <span class="project-overlay">Ver detalhes</span>
+                            </div>
+                        </button>
+
+                        <div class="project-content">
+                            <h3>Listadex</h3>
+                            <p>
+                                Aplicação de produtividade desenvolvida com HTML, CSS e JavaScript,
+                                com recursos como filtros, busca, categorias, prioridade, data limite,
+                                drag and drop, dark mode e persistência com localStorage.
+                            </p>
+
+                            <div class="project-tags">
+                                <span>localStorage</span>
+                                <span>HTML</span>
+                                <span>JavaScript</span>
+                                <span>lógica de dados</span>
+                            </div>
+
+                            <div class="project-links">
+                                <button class="project-detail-btn" type="button" data-project="listadex">
+                                    Ver detalhes
+                                </button>
+                                <a href="https://github.com/Dexart2026/Listadex" target="_blank"
+                                    rel="noopener noreferrer">GitHub</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato">
+            <div class="container">
+                <div class="contact-box reveal">
+                    <h2 class="section-title">Vamos conversar?</h2>
+                    <p>
+                        Estou aberto a oportunidades de estágio, freelas pequenos e conexões
+                        com pessoas da área de tecnologia. Você pode falar comigo pelas
+                        redes sociais ou pelo WhatsApp.
+                    </p>
+
+                    <a href="https://wa.me/5522998224615" target="_blank" rel="noopener noreferrer"
+                        class="btn btn-primary">
+                        <i class="fa-brands fa-whatsapp"></i> Entrar em contato
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>© 2026 André Caetano • Portfólio</p>
+        </div>
+    </footer>
+
+    <div class="project-modal" id="projectModal" aria-hidden="true">
+        <div class="project-modal-backdrop" id="projectModalBackdrop"></div>
+
+        <div class="project-modal-content" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+            <button class="project-modal-close" id="projectModalClose" type="button" aria-label="Fechar modal">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <div class="project-modal-header">
+                <img id="modalCover" src="" alt="" />
+            </div>
+
+            <div class="project-modal-body">
+                <h2 id="modalTitle"></h2>
+                <p id="modalDescription"></p>
+
+                <div class="modal-techs" id="modalTechs"></div>
+
+                <div class="modal-section">
+                    <h3>Mídias do projeto</h3>
+                    <div class="modal-gallery" id="modalGallery"></div>
+                </div>
+
+                <div class="modal-section">
+                    <h3>Vídeo</h3>
+                    <div class="modal-video" id="modalVideo"></div>
+                </div>
+
+                <div class="modal-section">
+                    <h3>Links</h3>
+                    <div class="modal-links" id="modalLinks"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="portifólio.js"></script>
+</body>
+
+</html>
